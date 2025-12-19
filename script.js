@@ -184,4 +184,5 @@ const createTag = (tag) => {
 };
 
 // Запуск
+
 init();
